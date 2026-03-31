@@ -1,0 +1,75 @@
+/* global styles for the event planner app */
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+}
+
+/* page wrapper */
+.page {
+  max-width: 950px;
+  margin: 30px auto;
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* headings */
+h1, h2, h3 {
+  color: #4a148c;
+}
+
+p {
+  color:#444;
+}
+
+/* material card improvements */
+mat-card {
+  border-left: 8px solid #7b1fa2;
+  border-radius: 16px !important;
+  margin-bottom: 18px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08) !important;
+  background: linear-gradient(to right, #ffffff, #f9f4ff);
+}
+
+/* form spacing */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.full-width {
+  width: 100%;
+}
+
+/* navbar links */
+a[mat-button] {
+  font-weight: 600;
+}
+
+/* colorful buttons */
+button[mat-raised-button] {
+  border-radius: 10px !important;
+}
+
+/* group error text */
+.group-error {
+  color: #d32f2f;
+  font-weight: 500;
+  margin-top: -5px;
+}
+
+/* section title bar */
+.section-title {
+  background: linear-gradient(90deg, #7b1fa2, #ab47bc);
+  color: white;
+  padding: 12px 18px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}

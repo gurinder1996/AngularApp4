@@ -1,0 +1,22 @@
+<div class="page">
+  <h2>Upcoming Events</h2>
+
+  <p *ngIf="loading">Loading events...</p>
+
+  <div *ngIf="!loading && events.length === 0">
+    No events available.
+  </div>
+
+  <mat-card *ngFor="let event of events" class="event-card">
+    <mat-card-title>{{ event.title }}</mat-card-title>
+    <mat-card-content>
+      <p><strong>Description:</strong> {{ event.description }}</p>
+      <p><strong>Category:</strong> {{ event.category }}</p>
+      <p><strong>Location:</strong> {{ event.location }}</p>
+      <p><strong>Start:</strong> {{ event.startDate }}</p>
+      <p><strong>End:</strong> {{ event.endDate }}</p>
+      <p><strong>Organizer:</strong> {{ event.organizerEmail }}</p>
+      <p><strong>Expected Attendees:</strong> {{ event.attendees }}</p>
+    </mat-card-content>
+  </mat-card>
+</div>

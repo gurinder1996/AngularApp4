@@ -1,0 +1,21 @@
+.page {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+}
+
+.event-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.group-error {
+  color: #c62828;
+  font-size: 14px;
+  margin-top: -8px;
+}

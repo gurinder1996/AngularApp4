@@ -1,0 +1,9 @@
+.page {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+}
+
+.event-card {
+  margin-bottom: 16px;
+}
